@@ -1,0 +1,9 @@
+{
+  "id": "gdrive-auto-upload",
+  "name": "GDrive Auto Image Uploader",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Uploads pasted images to GDrive and replaces local links with clickable thumbnails.",
+  "author": "Your Name",
+  "isDesktopOnly": false
+}
